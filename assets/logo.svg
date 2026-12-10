@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" role="img" aria-label="Quality Vet Botucatu - Consultório e Produtos Veterinários">
+  <title>Quality Vet Botucatu</title>
+  <!-- Símbolo: pata dentro de escudo/coração -->
+  <g>
+    <rect x="4" y="8" width="94" height="94" rx="26" fill="#08783B"/>
+    <path d="M51 84c-11 0-20-6-20-14 0-7 6-11 12-14 4-2 6-5 8-9 2 4 4 7 8 9 6 3 12 7 12 14 0 8-9 14-20 14z" fill="#FFFFFF"/>
+    <circle cx="30" cy="47" r="7" fill="#FFFFFF"/>
+    <circle cx="43" cy="37" r="7" fill="#FFFFFF"/>
+    <circle cx="59" cy="37" r="7" fill="#FFFFFF"/>
+    <circle cx="72" cy="47" r="7" fill="#FFFFFF"/>
+    <path d="M20 90c8 6 19 9 31 9s23-3 31-9" stroke="#D5A65B" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <!-- Logotipo tipográfico -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="112" y="52" font-size="38" font-weight="700" fill="#08783B" letter-spacing="0.5">QUALITY<tspan fill="#D5A65B"> VET</tspan></text>
+    <text x="113" y="76" font-size="15" font-weight="600" fill="#172B22" letter-spacing="4.2">BOTUCATU</text>
+    <text x="113" y="96" font-size="10.5" font-weight="500" fill="#68746D" letter-spacing="1.1">CONSULTÓRIO E PRODUTOS VETERINÁRIOS</text>
+  </g>
+</svg>
